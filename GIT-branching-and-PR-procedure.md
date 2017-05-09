@@ -1,0 +1,22 @@
+# GIT branching and PR procedure 
+
+## Start of Sprint
+Create a new branch named, "sprint-x-development" from the flexion/fs-intake-module master branch. (replace x with the sprint number e.g. sprint-1-development)
+
+Change .travis.yml config so that dev deployment to the cloud.gov staging site is initiated on the new sprint development branch.
+
+### Sprint branching
+During the sprint branches should be created from the "sprint-x-development" branch. Branches should be prefixed by the issue number, e.g. 23_issue_name
+
+### PRs during the sprint
+For the duration of the sprint, pull requests should be made to the "sprint-x-development" branch. PRs should be connected to the issue that the PR completes
+
+## End of Sprint
+### Create release branch
+At the end of the sprint, a release branch should be created and named "sprint-x-release"
+
+Create a pull request from sprint-x-development to sprint-x-release and merge the development branch into the release branch.
+
+### Release PR to 18F/fs-intake-module
+Create a PR from sprint-x-release to the dev branch of 18F/fs-intake-module
+
