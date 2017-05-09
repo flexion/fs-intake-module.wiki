@@ -11,6 +11,9 @@ During the sprint, branches should be created from the "sprint-x-development" br
 ### PRs during the sprint
 For the duration of the sprint, pull requests should be made to the "sprint-x-development" branch. PRs should be connected to the issue that the PR completes
 
+### PR approval and merging
+PRs need to be reviewed and approved by at least one other developer. After approved, reviewer can merge PR into sprint-x-development branch.
+
 ## End of Sprint
 ### Create release branch
 At the end of the sprint, a release branch should be created and named "sprint-x-release"
