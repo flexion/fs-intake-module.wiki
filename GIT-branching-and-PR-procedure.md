@@ -6,7 +6,7 @@ Create a new branch named, "sprint-x-development" from the flexion/fs-intake-mod
 Change .travis.yml config so that dev deployment to the cloud.gov staging site is initiated on the new sprint development branch.
 
 ### Sprint branching
-During the sprint branches should be created from the "sprint-x-development" branch. Branches should be prefixed by the issue number, e.g. 23_issue_name
+During the sprint, branches should be created from the "sprint-x-development" branch. Branches should be prefixed by the issue number, e.g. 23_issue_name
 
 ### PRs during the sprint
 For the duration of the sprint, pull requests should be made to the "sprint-x-development" branch. PRs should be connected to the issue that the PR completes
