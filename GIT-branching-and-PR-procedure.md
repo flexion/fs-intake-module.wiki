@@ -14,6 +14,8 @@ For the duration of the sprint, pull requests should be made to the "sprint-x-de
 ### PR approval and merging
 PRs need to be reviewed and approved by at least one other developer. After approved, reviewer can merge PR into sprint-x-development branch.
 
+Issue completed by PR can be moved into 'done' column on Zen Hub board.
+
 ## End of Sprint
 ### Create release branch
 At the end of the sprint, a release branch should be created and named "sprint-x-release"
