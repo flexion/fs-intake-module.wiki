@@ -25,7 +25,7 @@ Overall, each testing session could be considered successful with only limited o
 
 **Results and Insights**
 
-**Help Me Find a Permit**
+**Help Me Find a Permit** - 
 **Result:** _Successful_
 * All four users knew they needed the Non-Commercial Permit application.
 * Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path. This was likely due to lack of understanding the scenario.
@@ -37,13 +37,13 @@ Overall, each testing session could be considered successful with only limited o
 * No changes to basic concept at this point.
 * It may be a good idea to use more realistic/final questions and answers for future testing sessions.
 
-**Event Title**
+**Event Title** - 
 **Result:** _Successful_
 All four users quickly entered “Smith Wedding” without hesitation or confusion.
 
 Recommendations: No changes
 
-**Address**
+**Address** - 
 **Result:** _Somewhat successful_
 * Two users were a bit confused about what/whose address went here.
 * A third user called out that it might be confusing for individuals applying for a Non-Commercial Permit and hard to understand why this was different from the address of the individual identified as the primary permit holder.
@@ -56,14 +56,14 @@ Recommendations: No changes
 * Follow this up with permit holder details.
 * Make the email address a required field to enable confirmations.
 
-**Phone Numbers**
+**Phone Numbers** - 
 **Result:** _Mostly successful_
 Two users were concerned about which phone number went with which contact (organization or permit holder) and why two phone numbers were required.
 
 **Recommendations:** 
 Have one required phone field and check box to add additional numbers.
 
-**Event Details**
+**Event Details** - 
 **Result:** _Somewhat successful_ 
 * 3 users included the number of attendants in the description.
 * 3 users also included location in description.
@@ -71,7 +71,7 @@ Have one required phone field and check box to add additional numbers.
 **Recommendations:**
 Start this section with number of participant and spectators, then location, then show event description.
 
-**Attendants**
+**Attendants** - 
 **Result:** _Confusing_
 * Users were confused about what each attendant type was. “Why is this different from a single total?”
 * One user thought this would be confusing for an individual that was just having a group of friends or family at an event, especially with the field being required.
@@ -80,7 +80,7 @@ Start this section with number of participant and spectators, then location, the
 * One required field for attendants.
 * Additional optional field for spectators, with a definition of what would qualify.
 
-**Start/End Date and Time**
+**Start/End Date and Time** - 
 **Result:** _Mostly successful_ 
 * All users filled this out quickly and easily and had no issues with the UI.
 * Two users commented and seemed confused about the ending date.
@@ -90,7 +90,7 @@ Start this section with number of participant and spectators, then location, the
 After entering the start date, also fill the end date field with same date.
 
 
-**Permit Holders**
+**Permit Holders** - 
 **Result:** _Somewhat successful _
 * All users quickly and easily understood the UI for entering and adding a permit holder.
 * All four users said they thought users might be confused about the difference between the two types of permit holders, what “primary” meant compared to “secondary,” what their responsibilities were, etc. 
