@@ -25,6 +25,8 @@ Overall, each testing session could be considered successful with only limited o
 
 **Results and Insights**
 
+***
+
 **Help Me Find a Permit** - 
 **Result:** _Successful_
 * All four users knew they needed the Non-Commercial Permit application.
@@ -37,11 +39,15 @@ Overall, each testing session could be considered successful with only limited o
 * No changes to basic concept at this point.
 * It may be a good idea to use more realistic/final questions and answers for future testing sessions.
 
+***
+
 **Event Title** - 
 **Result:** _Successful_
 All four users quickly entered “Smith Wedding” without hesitation or confusion.
 
-Recommendations: No changes
+**Recommendations:** No changes
+
+***
 
 **Address** - 
 **Result:** _Somewhat successful_
@@ -56,12 +62,16 @@ Recommendations: No changes
 * Follow this up with permit holder details.
 * Make the email address a required field to enable confirmations.
 
+***
+
 **Phone Numbers** - 
 **Result:** _Mostly successful_
 Two users were concerned about which phone number went with which contact (organization or permit holder) and why two phone numbers were required.
 
 **Recommendations:** 
 Have one required phone field and check box to add additional numbers.
+
+***
 
 **Event Details** - 
 **Result:** _Somewhat successful_ 
@@ -70,6 +80,8 @@ Have one required phone field and check box to add additional numbers.
 
 **Recommendations:**
 Start this section with number of participant and spectators, then location, then show event description.
+
+***
 
 **Attendants** - 
 **Result:** _Confusing_
@@ -80,6 +92,8 @@ Start this section with number of participant and spectators, then location, the
 * One required field for attendants.
 * Additional optional field for spectators, with a definition of what would qualify.
 
+***
+
 **Start/End Date and Time** - 
 **Result:** _Mostly successful_ 
 * All users filled this out quickly and easily and had no issues with the UI.
@@ -89,6 +103,7 @@ Start this section with number of participant and spectators, then location, the
 **Recommendations:**
 After entering the start date, also fill the end date field with same date.
 
+***
 
 **Permit Holders** - 
 **Result:** _Somewhat successful _
