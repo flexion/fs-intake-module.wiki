@@ -4,7 +4,7 @@ To test the basic concept of the “help me find a permit” wizard flow and tes
 **Test Session Details**
 * 5 testers scheduled
 * 4 total testing sessions performed
-* Testers volunteered from an initial email outreach from F18
+* Testers volunteered from an initial email outreach from 18F
 * Each testing session was scheduled for 30 minutes and all 4 sessions lasted between 20-25 minutes
 * All users were sent a scenario script a few days before the scheduled testing session. The script included a scenario to give them context around the tasks they would be performing, as well as links to the location of the prototype and a link to the online meeting. 
 
