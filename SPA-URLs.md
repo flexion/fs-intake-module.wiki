@@ -11,4 +11,4 @@
 
     /admin/login
     /admin/applications
-    /admin/applications/review/{id}
+    /admin/applications/{id}
