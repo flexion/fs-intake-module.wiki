@@ -6,7 +6,6 @@
     /applications/temp-outfitters/new
     /applications/temp-outfitters/edit/{id}
     /applications/submitted/{id}
-    /wizard
     /wizard/steps/{id}
 
     /admin/login
