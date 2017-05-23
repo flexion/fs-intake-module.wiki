@@ -7,7 +7,7 @@
     /applications/temp-outfitters/edit/{id}
     /applications/submitted/{id}
 
-    /wizard/steps/{id}
+    /help-me-pick/steps/{id}
 
     /admin/login
     /admin/applications
