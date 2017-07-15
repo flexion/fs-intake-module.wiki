@@ -3,7 +3,7 @@
 ## Start of Sprint
 Create a new branch named, "sprint-x-development" from the flexion/fs-intake-module master branch. (replace x with the sprint number e.g. sprint-1-development)
 
-Change .travis.yml config so that dev deployment to the cloud.gov staging site is initiated on the new sprint development branch.
+Change circle.yml config so that dev deployment to the cloud.gov staging site is initiated on the new sprint development branch.
 
 ### Sprint branching
 During the sprint, branches should be created from the "sprint-x-development" branch. Branches should be prefixed by the issue number, e.g. 23_issue_name
@@ -18,10 +18,8 @@ Issue completed by PR can be moved into 'done' column on Zen Hub board.
 
 ## End of Sprint
 ### Create release branch
-At the end of the sprint, a release branch should be created and named "sprint-x-release"
-
-Create a pull request from sprint-x-development to sprint-x-release and merge the development branch into the release branch.
+At the end of the sprint, merge sprint-x-development branch into the flexion/fs-intake-module master branch.
 
 ### Release PR to 18F/fs-intake-module
-Create a PR from sprint-x-release to the dev branch of 18F/fs-intake-module
+Create a PR to 18F/fs-intake-module dev branch from flexion/fs-intake-module master branch and name it sprint-x-release
 
