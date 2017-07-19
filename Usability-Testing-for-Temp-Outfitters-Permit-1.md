@@ -4,14 +4,14 @@ Most users thought there was too much duplicative information gathered.
 All users thought it would be difficult (or unlikely) to complete the form in one sitting. They prefer saving the form and going back to complete it — all users liked the idea of a multi-stage process of application, where they would provide more details as the application moved closer to approval.
 
 **Questions/Solutions**
-	•	Save application for completing over time
+* Save application for completing over time
 
 
 # Applicant Information
 Most users had minimal issues with this section. Several users thought the small entity questions would be confusing — not that the description or question was presented poorly, but that it might just be a confusing topic in general and users might not want to read the fine print carefully.
 
-**Suggested Solutions**
-	•	None
+**Questions/Solutions**
+* None
 
 # Description of Activity
 Most users thought this entire section needed more clarification regarding what information was needed. It felt vague and too easy to submit too little information. Users were also concerned about the specifics required and didn’t feel like they would have that level of detail before the permit was approved. Users suggested giving more clarity about what details were needed, or breaking this section up into smaller questions that got at the details.
@@ -25,17 +25,14 @@ Most users thought the location field was too vague and would allow for incomple
 Most users were concerned with giving an accurate description of services and exact client base. Both might vary, once final trips are planned and many users felt like the variety of client base would make it difficult within one text field.
 
 **Questions/Solutions**
-	•	Create a UI for adding multiple trips and details
-
-	•	Review other permit info to see if it makes sense to apply to trip details (guides, operating plan, etc.)
-
-	•	Review the reason for trip detail information collection. Is it possible to collect the types of trips and general overview of what the organization might be planning and still get enough info to approve the permit?
-
-	•	Review options for adding a map to define location:
-	⁃	Add popular trails and locations as choices 
-	⁃	Create map with clearly marked locations, reference points and popular locations
-	⁃	Allow users to draw areas or paths and mark locations
-	⁃	Save coordinates to redisplay on a map within admin section
+* Create a UI for adding multiple trips and details
+* Review other permit info to see if it makes sense to apply to trip details (guides, operating plan, etc.)
+* Review the reason for trip detail information collection. Is it possible to collect the types of trips and general overview of what the organization might be planning and still get enough info to approve the permit?
+* Review options for adding a map to define location:
+* Add popular trails and locations as choices 
+* Create map with clearly marked locations, reference points and popular locations
+* Allow users to draw areas or paths and mark locations
+* Save coordinates to redisplay on a map within admin section
 
 # Advertising
 All users felt that the easiest and most accurate way to provide this information was via a website link. Most users didn’t think users filling out the application would be able to provide information about the specific marketing plans and think the field should be eliminated or made optional.
