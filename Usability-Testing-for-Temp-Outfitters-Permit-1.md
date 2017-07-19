@@ -48,6 +48,8 @@ Most users felt like this was clear, but might be hard to explain due to a varie
 
 Some users were curious about the purpose for this section, and wondered if it could be made more clear. Some organizations have scholarships and even though the cost may seem high, most participants would not be paying full price.
 
+Some users wondered if they would need to break out, gear rental, fees, guide fees etc.
+
 **Questions/Solutions**
 * Review the purpose for collecting information about charges and fees and add description to field title.
 
