@@ -40,9 +40,8 @@ All users felt that the easiest and most accurate way to provide this informatio
 Several users wondered what the purpose was for this section, and if there was a better way to get the information needed.
 
 **Questions/Solutions**
-	•	Request a promotions website or webpage link and eliminate the marketing plan information.
-
-	•	Review the purpose for requesting this information to make sure we are improving the user experience in a way that still obtains the required information.
+* Request a promotions website or webpage link and eliminate the marketing plan information.
+* Review the purpose for requesting this information to make sure we are improving the user experience in a way that still obtains the required information.
 
 # Client Charges
 Most users felt like this was clear, but might be hard to explain due to a variety of charges and payment requirements. 
@@ -50,7 +49,7 @@ Most users felt like this was clear, but might be hard to explain due to a varie
 Some users were curious about the purpose for this section, and wondered if it could be made more clear. Some organizations have scholarships and even though the cost may seem high, most participants would not be paying full price.
 
 **Questions/Solutions**
-	•	Review the purpose for collecting information about charges and fees and add description to field title.
+* Review the purpose for collecting information about charges and fees and add description to field title.
 
 # Guide Information
 Most users felt like they needed to collect more information and in more formats than would be realistic within one upload. One user already creates a spreadsheet based on this requirement, but still needs to collect guide certifications separately.
@@ -58,15 +57,11 @@ Most users felt like they needed to collect more information and in more formats
 Several users said they don’t hire or assign guides until they get the permit, so it’s hard to provide this information. They were curious what the Forest Service was looking for, and if they could make the guide requirements more clear to avoid over-documenting qualifications.
 
 **Questions/Solutions**
-	•	Could we allow organizations to upload their hiring requirements for guides showing they only hire guides who meet a particular set of skills, experience and certifications? Would this give the Forest Service enough info to approve a permit?
-
-	•	Could there be several application stages that have additional information requested with each stage? For example, once a permit is about to be approved, the final step would be to provide guide information to finalize the approval. Users could get an alert when a new stage has been reached, triggering the new requirements to be added to the saved application.
-
-	•	Could we verify guide certifications with certification IDs or links to certifications? This way, it could be added to a spreadsheet.
-
-	•	Create a spreadsheet template for required guide info.
-
-	•	Could we create a system of guide profiles that would be managed separately, possibly by the guides themselves? Then when applying for a permit, users could attach online profiles as identified guides for a permit application, instead of uploading all guide info for each permit. Guide profiles could be updated separately and may not need to be managed as often as permits are applied for.
+* Could we allow organizations to upload their hiring requirements for guides showing they only hire guides who meet a particular set of skills, experience and certifications? Would this give the Forest Service enough info to approve a permit?
+* Could there be several application stages that have additional information requested with each stage? For example, once a permit is about to be approved, the final step would be to provide guide information to finalize the approval. Users could get an alert when a new stage has been reached, triggering the new requirements to be added to the saved application.
+* Could we verify guide certifications with certification IDs or links to certifications? This way, it could be added to a spreadsheet.
+* Create a spreadsheet template for required guide info.
+* Could we create a system of guide profiles that would be managed separately, possibly by the guides themselves? Then when applying for a permit, users could attach online profiles as identified guides for a permit application, instead of uploading all guide info for each permit. Guide profiles could be updated separately and may not need to be managed as often as permits are applied for.
 
 # Operating Plan
 Most users thought most of the info in their operating plans was already covered in the application, but it didn’t seem like there was a common format between organizations.
@@ -80,40 +75,37 @@ None of the users preferred having all the info from the operating plan made par
 Some organizations didn’t create an operating plan at all and would not have one to upload. They did say they would use a template.
 
 **Questions/Solutions**
-	•	Considering the fact that most organizations already create an operating plan, this feature makes sense to leave as is.
-
-	•	Seeing that there was a lack of consistency in operating plan formats and internal requirements, we should develop an improved operating plan template. Explore formats and file types (e.g., pdf form, spreadsheet, etc). Once the template has been developed, evaluate if the elements of the application form can be eliminated. Decide if this operating plan template is required as opposed to an organization’s format.
+* Considering the fact that most organizations already create an operating plan, this feature makes sense to leave as is.
+* Seeing that there was a lack of consistency in operating plan formats and internal requirements, we should develop an improved operating plan template. Explore formats and file types (e.g., pdf form, spreadsheet, etc). Once the template has been developed, evaluate if the elements of the application form can be eliminated. Decide if this operating plan template is required as opposed to an organization’s format.
 
 # Acknowledgement of Risk
 Most organizations had participants sign these and would have access to them.
 
 **Questions/Solutions**
-	•	No changes
+* No changes
 
 # Liability Insurance
 All testers had this and would have access to the files for upload.
 
 **Questions/Solutions**
-	•	No changes
+* No changes
 
 # Experience
 Several users were concerned about who these questions referred to. The applicant? Each guide? The organization? 
 
 Most users were concerned with the violation and citation question. 
-- How far back did they have to go?
-- What if a guide had received a violation but was fired or no longer working for the organization?
-- Why would a guide’s behavior negatively affect our organization?
-- Could there be more information about the types of violations? (e.g., parking violation in National Forest parking lot vs. misuse of land).
-- What if we want to explain the circumstances?
+* How far back did they have to go?
+* What if a guide had received a violation but was fired or no longer working for the organization?
+* Why would a guide’s behavior negatively affect our organization?
+* Could there be more information about the types of violations? (e.g., parking violation in National Forest parking lot vs. misuse of land).
+* What if we want to explain the circumstances?
 
 Most users were concerned about this section not giving them enough of a chance to sell themselves.
 
 **Questions/Solutions**
-	•	Change the wording and make it clear whose experience we are trying to verify.
-
-	•	Decide on a time period for the violations/citations.
-
-	•	Put fields for each question, allowing users to add additional information.
+* Change the wording and make it clear whose experience we are trying to verify.
+* Decide on a time period for the violations/citations.
+* Put fields for each question, allowing users to add additional information.
 
 
 
