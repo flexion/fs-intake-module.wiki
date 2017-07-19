@@ -6,6 +6,7 @@ All users thought it would be difficult (or unlikely) to complete the form in on
 **Questions/Solutions**
 	•	Save application for completing over time
 
+
 # Applicant Information
 Most users had minimal issues with this section. Several users thought the small entity questions would be confusing — not that the description or question was presented poorly, but that it might just be a confusing topic in general and users might not want to read the fine print carefully.
 
