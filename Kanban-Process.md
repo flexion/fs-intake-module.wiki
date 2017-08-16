@@ -16,7 +16,7 @@
 ### Board columns
 - **New**: Stories to be reviewed by the team
 - **Product backlog**: Prioritized list of stories approved by the team
-- **Sprint backlog**: Prioritized and point estimated list of stories approved by the team for the current sprint
+- **Sprint backlog**: Prioritized, pointed and milestoned list of stories approved by the team for the current sprint
 - **In progress**: Currently working on the definition of done
 - **Ready for usability tests / 18F code review**
 - **Done**: all definition of done items checked, 18F code review complete
