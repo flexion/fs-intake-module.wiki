@@ -17,7 +17,7 @@ Review updates to the application elements, specifically:
 * Thoughts about service days calculation
 
 
-**# August 24 and 25, 2017**
+**August 24 and 25, 2017**
 
 Number of Users: TBD
 
