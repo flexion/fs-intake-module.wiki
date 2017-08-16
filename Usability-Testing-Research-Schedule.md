@@ -16,7 +16,8 @@ Review updates to the application elements, specifically:
 * Requiring less detail in overview of activity description
 * Thoughts about service days calculation
 
-**August 24 and 25, 2017**
+
+**# August 24 and 25, 2017**
 
 Number of Users: TBD
 
