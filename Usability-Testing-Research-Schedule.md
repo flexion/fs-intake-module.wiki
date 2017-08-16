@@ -4,7 +4,7 @@ Number of Users: 3
 
 Type: Outfitter Guides
 
-Review landing page to get reaction, expectations and feedback to the Login.gov log.
+Review landing page to get reaction, expectations and feedback to the Login.gov logo.
 
 Review application to get reaction, expectations and feedback on the side bar menu and UI, specifically:
 * Do users understand the purpose?
