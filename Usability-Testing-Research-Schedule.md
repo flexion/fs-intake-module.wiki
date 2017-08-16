@@ -1,0 +1,23 @@
+**# August 17, 2017**
+Number of Users: 3
+Type: Outfitter Guides
+
+Review landing page to get reaction, expectations and feedback to the Login.gov log.
+
+Review application to get reaction, expectations and feedback on the side bar menu and UI, specifically:
+* Do users understand the purpose?
+* Do they instinctively assume it will allow them to navigate?
+* Is it useful?
+
+Updates to the application elements, specifically:
+* Requiring fewer documentation for initial submission
+* Requiring less detail in overview of activity description
+* Thoughts about service days calculation
+
+**# August 24 and 25, 2017**
+Number of Users: TBD
+Type: Special Use Admins
+
+Review findings from Aug 17th Research with Outfitters and Guides.
+Review new layout of Application landing page.
+
