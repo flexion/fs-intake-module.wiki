@@ -38,6 +38,7 @@ Review confirmation landing page.
 Review log in process.
 Review UI for accessing past application and replying to admin requests.
 
+
 **September 7 and 8, 2017**
 
 Number of Users: TBD
@@ -56,13 +57,11 @@ Type: Outfitter Guides
 
 Review entire path to application submission
 
+
 **September 21 and 22, 2017**
 
 Number of Users: TBD
 
-Type: Review real life use cases and tasks.
+Type: Special Use Admins
 
-Review submitting request to applicants
-Review viewing different application types
-
-
+Review real life use cases and tasks.
