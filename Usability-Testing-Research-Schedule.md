@@ -1,4 +1,4 @@
-**August 17, 2017**
+# August 17, 2017
 
 Number of Users: 3
 
@@ -16,8 +16,9 @@ Review updates to the application elements, specifically:
 * Requiring less detail in overview of activity description
 * Thoughts about service days calculation
 
+[Results](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-8-17-2017)
 
-**August 24 and 25, 2017**
+# August 24 and 25, 2017
 
 Number of Users: 3
 
@@ -27,7 +28,7 @@ Review findings from Aug 17th Research with Outfitters and Guides.
 Review new layout of admin landing page.
 
 
-**August 31 and September 1, 2017**
+# August 31 and September 1, 2017
 
 Number of Users: TBD
 
@@ -39,7 +40,7 @@ Review log in process.
 Review UI for accessing past application and replying to admin requests.
 
 
-**September 7 and 8, 2017**
+# September 7 and 8, 2017
 
 Number of Users: TBD
 
@@ -49,7 +50,7 @@ Review submitting request to applicants
 Review viewing different application types
 
 
-**September 14 and 15, 2017**
+# September 14 and 15, 2017
 
 Number of Users: TBD
 
@@ -58,7 +59,7 @@ Type: Outfitter Guides
 Review entire path to application submission
 
 
-**September 21 and 22, 2017**
+# September 21 and 22, 2017
 
 Number of Users: TBD
 
