@@ -34,7 +34,7 @@ Number of Users: TBD
 
 Type: Outfitter Guides
 
-Review changes based on Aug 17th research. 
+Review changes based on previous research. 
 Review confirmation landing page.
 Review log in process.
 Review UI for accessing past application and replying to admin requests.
@@ -56,7 +56,8 @@ Number of Users: TBD
 
 Type: Outfitter Guides
 
-Review entire path to application submission
+Review changes based on previous research. 
+Review changes to past application access.
 
 
 # September 21 and 22, 2017
@@ -65,4 +66,31 @@ Number of Users: TBD
 
 Type: Special Use Admins
 
-Review real life use cases and tasks.
+Review realistic use cases and tasks.
+
+
+# September 28 and 29, 2017
+
+Number of Users: TBD
+
+Type: Outfitter Guides
+
+Review changes based on previous research. 
+
+
+# October 5 and 6, 2017
+
+Number of Users: TBD
+
+Type: Special Use Admins
+
+Review realistic use cases and tasks.
+
+
+# October 12 and 13, 2017
+
+Number of Users: TBD
+
+Type: Outfitter Guides
+
+Review changes based on previous research. 
