@@ -85,7 +85,7 @@ Uploaded files easily. No issues or confusion
 Felt it was clear when upload was successful
 Didn’t feel there was a need for a delete button. Thought it was redundant, since the file is required, you’d have to replace it or use it.
 
-**Results and Insights**
+# Results and Insights
 The only real pattern was that both paths were very successful with all users. Minimal to no confusion or delay. 
 
 While there were not patterns of suggested improvements there are two pieces of feedback I think are valid.
