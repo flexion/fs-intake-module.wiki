@@ -35,12 +35,12 @@ Overall, each testing session could be considered successful with only limited o
 # Results and Insights
 
 ## Help Me Find a Permit
-### Result: Successful
+#### Result: Successful
 * All four users knew they needed the Non-Commercial Permit application.
 * Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path, likely due to lack of understanding the scenario.
 * Once on the correct path, all users went through the questions quickly and without issue.
 
-### Recommendations:
+#### Recommendations:
 * No changes to basic concept at this point.
 * It may be a good idea to use more realistic/final questions and answers for future testing sessions.
 
