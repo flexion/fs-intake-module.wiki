@@ -15,7 +15,7 @@ Each tester was informed that the tasks were designed to test the process flow a
 
 Each tester then received a quick overview of the task to give them the basic concept outlined in the scenario to make sure they understood the basic, most important tasks.
 
-### Changes made based on first testing session
+### Changes made based on the first testing session
 * Two options for applicant type, Organization and Individual. This choice results in a slightly different experience for “Applicant Information.” For Individuals, the main contact was the primary permit holder. For Organizations, the main contact was the organization and the primary permit holder was listed below.
 * Permit holders were moved to the beginning of the application, to associate them more closely to the applicant information.
 * The secondary phone number was made optional and triggered by a check box to match other conditional elements.
