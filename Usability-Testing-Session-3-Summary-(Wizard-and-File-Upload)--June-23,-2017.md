@@ -78,16 +78,16 @@ Uploaded files easily. No issues or confusion. Felt it was clear when upload was
 * While there were not patterns of suggested improvements there are two pieces of feedback I think are valid.
 
 ## File Upload
-### Result:
-* Danielle wondered if users would understand that the instructions regarding all fields being required included the file upload.**
+#### Result:
+* Danielle wondered if users would understand that the instructions regarding all fields being required included the file upload.
 
-### Recommendation:
+#### Recommendation:
 * Put, “no file uploaded” and the file name in a field. If this in not possible, reword the instructions to include the file upload as well as the fields.
 
 ## Wizard Flow
-### Result:
+#### Result:
 * Jeff felt like the final screen could seem a bit more final, look different from the other pages, like a success page.
 * Kelly thought the final screen of the wizard was another question and took a second to realize it was the final screen.
 
-### Recommendation:
+#### Recommendation:
 * Alter the appearance of the final wizard screen that reveals the correct permit to look more like a final/success screen.
