@@ -40,62 +40,62 @@ Overall, each testing session could be considered successful with only limited o
 * Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path, likely due to lack of understanding the scenario.
 * Once on the correct path, all users went through the questions quickly and without issue.
 
-Recommendations:
+### Recommendations:
 * No changes to basic concept at this point.
 * It may be a good idea to use more realistic/final questions and answers for future testing sessions.
 
-**Individual or Organization**
-Result: Successful
+## Individual or Organization
+### Result: Successful
 * All users understood this. They chose Individual, without pause or issue.
 
-Recommendations: None
+### Recommendations: None
 
-**Primary Permit Holder Name and Address**
-Result: Successful
+## Primary Permit Holder Name and Address
+### Result: Successful
 * After selecting “Individual,” all users quickly completed Primary Permit Holder Name and Address.
 
-Recommendations:
+### Recommendations:
 * Test organization scenario 
 
-**Phone Numbers** (switched “required” second phone number to “optional” with checkbox)
-Result: Successful
+## Phone Numbers (switched “required” second phone number to “optional” with checkbox)
+### Result: Successful
 No issue. All users added one phone number.
 
-Recommendations:  None
+### Recommendations:  None
 
-**Secondary Permit Holder**
-Result: Successful
+## Secondary Permit Holder
+### Result: Successful
 * All users quickly added a secondary permit holder. One user commented, while hovering over the “Secondary permit holder address same as primary permit holder address” that they were going to use the same address.
 
-Recommendations: 
+### Recommendations: 
 * Design issue noticed during review: The “add a secondary permit holder” checkbox feels like it is kind of hanging out on its own. Maybe add the Headline and have the checkbox below.
 
-**Event Title**
-Result: Successful
+## Event Title
+### Result: Successful
 * All users filled this out quickly.
 
-Recommendations: None
+### Recommendations: None
 
-**Event Location**
-Result: Somewhat successful 
+## Event Location
+### Result: Somewhat successful 
 * Users were confused about which park they should enter as the location. This doesn’t seem like an issue that needs to be addressed. If the permit is labeled as being for a particular Forest or the user chooses a Forest as one of the steps made before getting the application, users will understand the context of “location” is within the defined Forest.
 
-Recommendations:
+### Recommendations:
 * Possibly label the application with the Forest name iand include in the location field description.
 
-**Attendants**
-Result: Somewhat successful
+## Attendants
+### Result: Somewhat successful
 * “Spectators” seems to be a concept that confuses all users. Mainly in the use case of applying for an individual permit. One user expected spectators to be defined as someone who’s paying to attend the event. I would guess that most non-commercial permit applicants would skip over this and assume it does not apply to them. These issues were likely caused by too much analysis of the process, not a UX flaw.
 
-Recommendations: 
+### Recommendations: 
 * We should discuss how often spectators are included in non-commercial events and use cases. 
 * Consider editing the description.
 
-**Start/End Date and Time**
-Result: Mostly successful 
+## Start/End Date and Time
+### Result: Mostly successful 
 * As in the first tests, users filled this out quickly with little difficulty.
 * There was one user that had issue with having to enter “minutes” after choosing 10:00.
 * Two users suggested adding a calendar picker but did not have an issue with the current date entry UI. The comments seemed more like a “nice to have” than a required solution to a problem.
 
-Recommendations:
+### Recommendations:
 * Have the default value of “Minutes” set to “:00”
