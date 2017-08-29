@@ -25,93 +25,77 @@ Overall, each testing session could be considered successful with only limited o
 
 # Results and Insights
 
-***
-
-# Help Me Find a Permit
-**Result:** _Successful_
+## Help Me Find a Permit
+#### Result:  Successful
 * All four users knew they needed the Non-Commercial Permit application.
 * Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path. This was likely due to lack of understanding the scenario.
 * Once on the correct path, all users went through the questions quickly and without issue.
 * One user had an issue with the wording “regular person.” It was explained that the working was not final.
 * Another user actually liked the working “regular person” they thought it might be engaging to general users that feel uncomfortable with the national forest permit environment and vocabulary.
 
-**Recommendations:**
+#### Recommendations:
 * No changes to basic concept at this point.
 * It may be a good idea to use more realistic/final questions and answers for future testing sessions.
 
-***
-
-**Event Title** - 
-**Result:** _Successful_
+## Event Title 
+#### Result:  Successful
 All four users quickly entered “Smith Wedding” without hesitation or confusion.
 
-**Recommendations:** No changes
+#### Recommendations:  No changes
 
-***
-
-**Address** - 
-**Result:** _Somewhat successful_
+## Address
+#### Result:  Somewhat successful
 * Two users were a bit confused about what/whose address went here.
 * A third user called out that it might be confusing for individuals applying for a Non-Commercial Permit and hard to understand why this was different from the address of the individual identified as the primary permit holder.
 * All users expected to receive a confirmation email.
 
-**Recommendations:**
+#### Recommendations:
 * Add a conditional question (after the event title) asking if the application is for an individual or organization. Deliver a slightly different and more customized experience for each.
 * If individual, ask for primary permit holder name and address.
 * If organization, ask for organization name and address.
 * Follow this up with permit holder details.
 * Make the email address a required field to enable confirmations.
 
-***
-
-**Phone Numbers** - 
-**Result:** _Mostly successful_
+## Phone Numbers
+#### Result:  Mostly successful
 Two users were concerned about which phone number went with which contact (organization or permit holder) and why two phone numbers were required.
 
-**Recommendations:** 
+#### Recommendations:
 Have one required phone field and check box to add additional numbers.
 
-***
-
-**Event Details** - 
-**Result:** _Somewhat successful_ 
+## Event Details
+#### Result:  Somewhat successful 
 * 3 users included the number of attendants in the description.
 * 3 users also included location in description.
 
-**Recommendations:**
+#### Recommendations:
 Start this section with number of participant and spectators, then location, then show event description.
 
-***
-
-**Attendants** - 
-**Result:** _Confusing_
+## Attendants
+#### Result:  Confusing
 * Users were confused about what each attendant type was. “Why is this different from a single total?”
 * One user thought this would be confusing for an individual that was just having a group of friends or family at an event, especially with the field being required.
 
-**Recommendations:** 
+#### Recommendations:
 * One required field for attendants.
 * Additional optional field for spectators, with a definition of what would qualify.
 
-***
-
-**Start/End Date and Time** - 
-**Result:** _Mostly successful_ 
+## Start/End Date and Time
+#### Result:  Mostly successful
 * All users filled this out quickly and easily and had no issues with the UI.
 * Two users commented and seemed confused about the ending date.
 * Three users comments that they felt like most events would end on the same date, so it seemed odd to enter the ending date.
 
-**Recommendations:**
+#### Recommendations:
 After entering the start date, also fill the end date field with same date.
 
-***
-
-**Permit Holders** - 
-**Result:** _Somewhat successful _
+## Permit Holders
+#### Result:  Somewhat successful
 * All users quickly and easily understood the UI for entering and adding a permit holder.
 * All four users said they thought users might be confused about the difference between the two types of permit holders, what “primary” meant compared to “secondary,” what their responsibilities were, etc. 
 * Three users also commented that it was somewhat confusing to be adding a permit holder if an individual was applying. They may feel like they were already added above in the Event information section.
 
-**Recommendations:**
+#### Recommendations:
 * Collect Event title and add conditional radio buttons asking if applicant is an individual or organization.
 * In the case of an individual, the applicant info should double as the contact info for the primary permit holder with an option to add a secondary permit holder, moving the secondary permit holder UI directly below the applicant/primary permit holder info.
 * In the case of an organization, the applicant info would be the organization's info with the requirement of adding a primary permit holder name, moving that info directly below the applicant info.
