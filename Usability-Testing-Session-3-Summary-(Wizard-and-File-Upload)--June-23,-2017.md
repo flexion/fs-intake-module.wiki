@@ -2,11 +2,14 @@
 To test the help me find a permit wizard and file upload functionality.
 
 # Test Session Details
-5 testers scheduled
-5 total testing sessions performed
-Reached out to testers who enjoy doing activities which could entail needing to apply for a non-commercial permit.
+*5 testers scheduled
+*5 total testing sessions performed
+*Reached out to testers who enjoy doing activities which could entail needing to apply for a non-commercial permit.
 
 # Session Overview
+Each tester was asked to navigate through the help me find a permit wizard.
+
+Each tester was asked to perform uploading a file through the file upload functionality.
 **Anne**
 41
 Disability benefits manager University of Minnesota
