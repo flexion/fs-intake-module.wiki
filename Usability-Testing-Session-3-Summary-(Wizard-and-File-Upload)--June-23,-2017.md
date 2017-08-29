@@ -37,7 +37,7 @@ Each tester was asked to navigate through the help me find a permit wizard.
 
 Each tester was asked to perform uploading a file through the file upload functionality.
 
-# General Outcomer
+# General Outcomes
 ## Anne
 ### Wizard Flow
 Had no issues moving quickly through the process to the application. Understood clearly that the final screen would take her to the correct application. Used the phrases “Fast, easy” and “Was really simple”.
