@@ -3,7 +3,7 @@ To test the help me find a permit wizard and file upload functionality.
 
 # Test Session Details
 * 5 testers scheduled
-    * Anne
+    * **Anne**
         * Age 41
         * Disability benefits manager at the University of Minnesota
         * Avid camper and hiker.
