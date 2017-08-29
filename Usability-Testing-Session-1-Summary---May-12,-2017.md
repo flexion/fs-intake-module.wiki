@@ -2,14 +2,14 @@
 To test the basic concept of the “help me find a permit” wizard flow and test the initial state of the application form. 
 
 # Test Session Details
-* 5 testers scheduled
-* 4 total testing sessions performed
+* 5 testers scheduled.
+* 4 total testing sessions performed.
 * Testers volunteered from an initial email outreach from 18F
-* Each testing session was scheduled for 30 minutes and all 4 sessions lasted between 20-25 minutes
+* Each testing session was scheduled for 30 minutes and all 4 sessions lasted between 20-25 minutes.
 * All users were sent a scenario script a few days before the scheduled testing session. The script included a scenario to give them context around the tasks they would be performing, as well as links to the location of the prototype and a link to the online meeting. 
 
 # Session Overview
-Each tester was asked if they had a preference for applying / signing up online vs. using a paper form or over the phone. All four users preferred using an online form. One use said they prefer online forms, but tend to give up and call fairly quickly if the form is difficult to use or confusing
+Each tester was asked if they had a preference for applying / signing up online vs. using a paper form or over the phone. All four users preferred using an online form. One user said they prefer online forms, but tend to give up and call fairly quickly if the form is difficult to use or confusing.
 
 Each tester was informed that the tasks were designed to test the process flow and user experience of the form, not their technical ability or familiarity with online forms.
 
@@ -27,11 +27,11 @@ Overall, each testing session could be considered successful with only limited o
 
 ## Help Me Find a Permit
 #### Result:  Successful
-* All four users knew they needed the Non-Commercial Permit application.
-* Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path. This was likely due to lack of understanding the scenario.
+* All four users knew they needed the non-commercial permit application.
+* Three of the four users assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path. This was likely due to lack of understanding the scenario.
 * Once on the correct path, all users went through the questions quickly and without issue.
 * One user had an issue with the wording “regular person.” It was explained that the working was not final.
-* Another user actually liked the working “regular person” they thought it might be engaging to general users that feel uncomfortable with the national forest permit environment and vocabulary.
+* Another user actually liked the wording “regular person” as they thought it might be engaging to general users that feel uncomfortable with the national forest permit environment and vocabulary.
 
 #### Recommendations:
 * No changes to basic concept at this point.
@@ -46,7 +46,7 @@ All four users quickly entered “Smith Wedding” without hesitation or confusi
 ## Address
 #### Result:  Somewhat successful
 * Two users were a bit confused about what/whose address went here.
-* A third user called out that it might be confusing for individuals applying for a Non-Commercial Permit and hard to understand why this was different from the address of the individual identified as the primary permit holder.
+* A third user called out that it might be confusing for individuals applying for a non-commercial permit and hard to understand why this was different from the address of the individual identified as the primary permit holder.
 * All users expected to receive a confirmation email.
 
 #### Recommendations:
@@ -84,10 +84,10 @@ Start this section with number of participant and spectators, then location, the
 #### Result:  Mostly successful
 * All users filled this out quickly and easily and had no issues with the UI.
 * Two users commented and seemed confused about the ending date.
-* Three users comments that they felt like most events would end on the same date, so it seemed odd to enter the ending date.
+* Three users commented that they felt like most events would end on the same date, so it seemed odd to enter the ending date.
 
 #### Recommendations:
-After entering the start date, also fill the end date field with same date.
+After entering the start date, also auto-fill the end date field with same date.
 
 ## Permit Holders
 #### Result:  Somewhat successful
