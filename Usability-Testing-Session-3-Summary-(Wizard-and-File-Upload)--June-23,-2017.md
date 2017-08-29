@@ -1,3 +1,16 @@
+Purpose
+
+To test the help me find a permit wizard and file upload functionality.
+
+Test Session Details
+
+5 testers scheduled
+5 total testing sessions performed
+Reached out to testers who enjoy doing activities which could entail needing to apply for a non-commercial permit.
+Session Overview
+
+
+
 **Anne**
 41
 Disability benefits manager University of Minnesota
