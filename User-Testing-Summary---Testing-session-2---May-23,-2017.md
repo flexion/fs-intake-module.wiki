@@ -57,7 +57,7 @@ Overall, each testing session could be considered successful with only limited o
 #### Recommendations:
 * Test organization scenario 
 
-## Phone Numbers (switched “required” second phone number to “optional” with checkbox)
+## Phone Numbers *(switched “required” second phone number to “optional” with checkbox)*
 #### Result: Successful
 No issue. All users added one phone number.
 
