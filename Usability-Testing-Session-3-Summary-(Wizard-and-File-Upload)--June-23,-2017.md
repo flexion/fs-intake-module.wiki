@@ -6,8 +6,28 @@ To test the help me find a permit wizard and file upload functionality.
     * **Anne**
         * Age 41
         * Disability benefits manager at the University of Minnesota
-        * Avid camper and hiker.
+        * Avid camper and hiker
         * Has never applied for a National Forest permit but has used national parks and forests.
+    * **Danielle**
+        * Age 34
+        * Creative Director
+        * Competitive mountain bike racer 
+        * Has never applied for a National Forest permit but has used national forests.
+    * **Jeff**
+        * Age 50
+        * Director of Strategic Sourcing at Carlson Rezidor Hotel Group
+        * Competitive long distance runner
+        * Has never applied for a National Forest permit but has used national parks and forests.
+    * **Kelly**
+        * Age 41
+        * Instructor at a technical college 
+        * Camper and hiker
+        * Has never applied for a National Forest permit but has used national parks and forests.
+    * **Dave**
+        * Age 52
+        * Business Consultant
+        * Avid camper and hiker in US and around the world. 
+        * Has never applied for a National Forest permit but has used national parks and forests frequently.
         
 * 5 total testing sessions performed
 * Reached out to testers who enjoy doing activities which could entail needing to apply for a non-commercial permit.
@@ -29,11 +49,6 @@ Felt it was clear when upload was successful
 Didn’t feel there was a need for a delete button. Felt that if she didn’t want that file uploaded and didn’t want to replace it she would most likely be abandoning the application anyway.
 
 **Danielle**
-34
-Creative Director
-Competitive mountain bike racer 
-Has never applied for a National Forest permit but has used national forests.
-
 Wizard Flow:
 Thought the first two buttons on the landing page could have a more actionable CTA to match the third. 
 Suggested a progress bar. I explained that the number of questions might change based on answers. She then agreed it would be more annoying to have the progress bar and have the steps change than to not have one.
@@ -44,11 +59,6 @@ Suggested a “delete” and “replace” button after file was successfully up
 Wondered if users would understand that the instructions regarding all fields being required included the file upload.
 
 **Jeff** 
-50
-Director of Strategic Sourcing at Carlson Rezidor Hotel Group
-Competitive long distance runner
-Has never applied for a National Forest permit but has used national parks and forests.
-
 Wizard Flow: 
 Had no issues moving quickly through the process to the application.
 Felt like the final screen could look a bit more final, look different from the other pages, like a success page.
@@ -59,11 +69,6 @@ Uploaded files easily. No issues or confusion
 Felt it was clear when upload was successful
 
 **Kelly**
-41
-Instructor at technical college 
-Camper and hiker.
-Has never applied for a National Forest permit but has used national parks and forests.
-
 Wizard Flow: 
 Had no issues moving quickly through the process to the application.
 Thought the final screen of the wizard was another question and took a second to realize it was the final screen.
@@ -74,11 +79,6 @@ Felt it was clear when upload was successful
 Thought it would be unnecessary to have a delete button in addition to the replace button. Also thought it would be unlikely that anyone wouldn’t just upload the correct file initially. He though that once seeing that the files were needed, he would abandon the form to prepare the files and then come back. So by the time he was uploading he would have had all the files ready and set aside.
 
 Dave 
-52
-Business Consultant
-Avid camper and hiker in US and around the world. 
-Has never applied for a National Forest permit but has used national parks and forests frequently.
-
 Wizard Flow: 
 Had no issues moving quickly through the process to the application.
 Felt clear as the the process and what he needed to do.
