@@ -1,21 +1,21 @@
-**Purpose**
+# Purpose
 To test the basic concept of the “help me find a permit” wizard flow and test the initial state of the application form. 
 
-**Test Session Details**
+# Test Session Details
 * 5 testers scheduled
 * 4 total testing sessions performed
 * Testers volunteered from an initial email outreach from 18F
 * Each testing session was scheduled for 30 minutes and all 4 sessions lasted between 20-25 minutes
 * All users were sent a scenario script a few days before the scheduled testing session. The script included a scenario to give them context around the tasks they would be performing, as well as links to the location of the prototype and a link to the online meeting. 
 
-**Session Overview**
+# Session Overview
 Each tester was asked if they had a preference for applying / signing up online vs. using a paper form or over the phone. All four users preferred using an online form. One use said they prefer online forms, but tend to give up and call fairly quickly if the form is difficult to use or confusing
 
 Each tester was informed that the tasks were designed to test the process flow and user experience of the form, not their technical ability or familiarity with online forms.
 
 Each tester then received a quick overview of the task to give them the basic concept outlined in the scenario to make sure they understood the basic, most important tasks.
 
-**General Outcome**
+# General Outcome
 Overall, each testing session could be considered successful with only limited or minor issues, delays or confusion.
 
 * No testers had issues with the “help me find a permit” flow.
@@ -23,11 +23,11 @@ Overall, each testing session could be considered successful with only limited o
 * None of the issues were dead ends or critical to the application completion.
 * Two testers commented that the form was very quick and easy.
 
-**Results and Insights**
+# Results and Insights
 
 ***
 
-**Help Me Find a Permit** - 
+# Help Me Find a Permit
 **Result:** _Successful_
 * All four users knew they needed the Non-Commercial Permit application.
 * Three of the four assumed we wanted them to go through the path of finding a permit regardless. One needed to be prompted to go back and use that particular path. This was likely due to lack of understanding the scenario.
