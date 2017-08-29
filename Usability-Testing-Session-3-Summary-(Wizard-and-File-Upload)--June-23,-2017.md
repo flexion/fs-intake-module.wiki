@@ -39,38 +39,38 @@ Each tester was asked to perform uploading a file through the file upload functi
 
 # General Outcomes
 ## Anne
-### Wizard Flow
+#### Wizard Flow
 Had no issues moving quickly through the process to the application. Understood clearly that the final screen would take her to the correct application. Used the phrases “Fast, easy” and “Was really simple”.
 
-### File Upload
+#### File Upload
 Uploaded files easily. No issues or confusion. Felt it was clear when upload was successful. Didn’t feel there was a need for a delete button. Felt that if she didn’t want that file uploaded and didn’t want to replace it she would most likely be abandoning the application anyway.
 
 ## Danielle
-### Wizard Flow
+#### Wizard Flow
 Thought the first two buttons on the landing page could have a more actionable CTA to match the third. Suggested a progress bar. I explained that the number of questions might change based on answers. She then agreed it would be more annoying to have the progress bar and have the steps change than to not have one.
 
-### File Upload
+#### File Upload
 Uploaded a PDF smoothly and quickly. Tried uploading an incorrect file type and thought the error message was clear. Suggested a “delete” and “replace” button after file was successfully uploaded. Wondered if users would understand that the instructions regarding all fields being required included the file upload.
 
 ## Jeff
-### Wizard Flow
+#### Wizard Flow
 Had no issues moving quickly through the process to the application. Felt like the final screen could look a bit more final, and look different from the other pages maybe like a success page. Said that it was “Pretty straightforward and works smoothly”.
 
-### File Upload
+#### File Upload
 Uploaded files easily with no issues or confusion. Felt it was clear when upload was successful.
 
 ## Kelly
-### Wizard Flow
+#### Wizard Flow
 Had no issues moving quickly through the process to the application. Thought the final screen of the wizard was another question and took a second to realize it was the final screen.
 
-### File Upload
+#### File Upload
 Uploaded files easily with no issues or confusion. Felt it was clear when upload was successful. Thought it would be unnecessary to have a delete button in addition to the replace button. Also thought it would be unlikely that anyone wouldn’t just upload the correct file initially. He thought that once seeing that the files were needed, he would abandon the form to prepare the files and then come back. So by the time he was uploading he would have had all the files ready and set aside.
 
 ## Dave 
-### Wizard Flow
+#### Wizard Flow
 Had no issues moving quickly through the process to the application. Felt clear about the process and what he needed to do. Stated it was “Really simple and easy, no problem”.
 
-### File Upload
+#### File Upload
 Uploaded files easily. No issues or confusion. Felt it was clear when upload was successful. Didn’t feel there was a need for a delete button. Thought it was redundant, since the file is required, you’d have to replace it or use it.
 
 # Results and Insights
