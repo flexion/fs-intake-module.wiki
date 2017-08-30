@@ -1,11 +1,11 @@
-## User Research Results
+## User research results
 
-[Usability Testing Session 1 Summary - May 12, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-1-Summary---May-12,-2017)
+[Usability testing session 1 summary - May 12, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-1-Summary---May-12,-2017)
 
-[Usability Testing Session 2 Summary - May 23, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-testing-session-2-summary-May-23,-2017)
+[Usability testing session 2 summary - May 23, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-testing-session-2-summary-May-23,-2017)
 
-[Usability Testing Session 3 Summary - June 23, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-3-Summary-(Wizard-and-File-Upload)--June-23,-2017)
+[Usability testing session 3 summary - June 23, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-3-Summary-(Wizard-and-File-Upload)--June-23,-2017)
 
-[Usability Testing Session 4 Summary - July 19, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-4-Summary---July-19,-2017)
+[Usability testing session 4 summary - July 19, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-4-Summary---July-19,-2017)
 
-[Usability Testing Session 5 Summary - August 17, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-5-Summary-August-17,-2017)
+[Usability testing session 5 summary - August 17, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-5-Summary-August-17,-2017)
