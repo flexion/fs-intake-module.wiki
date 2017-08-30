@@ -20,9 +20,10 @@ To test changes made to the temporary outfitter's from round 1 of usability test
 ## Description of proposed activity
 
 #### Results: somewhat successful
-* **Start/end date:** All user felt that this was clear and represented the time period they were hoping to plan trips, not number of service days.
+* **Start/end date**
+    * All user felt that this was clear and represented the time period they were hoping to plan trips, not number of service days.
 
-##### Description of trips (number of trips, party size, locations, party size, services)
+* **Description of trips (number of trips, party size, locations, party size, services)**
     * Several users felt that due to planning multiple types of trips and activities that they might need a set of fields for each trip type within the time period requested. The expectation was that each field was for a particular trip.
     * Two users, as well as several in past tests, suggested allowing for an upload of a PDF from CalTopo to communicate location, rather than a written description.
 
