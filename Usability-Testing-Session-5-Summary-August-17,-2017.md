@@ -1,3 +1,15 @@
+# Purpose
+To test changes made to the temporary outfitter's from round 1 of usability testing.
+
+# Test Session Details
+* 3 testers scheduled
+* 3 total testing sessions performed
+
+# Session Overview
+* Each tester was asked to fill out a temp outfitter application.
+
+# General Outcome
+
 # Applicant info
 Most users didn’t think they should have to enter the website twice, once in applicant info and once in the advertising section.
 
