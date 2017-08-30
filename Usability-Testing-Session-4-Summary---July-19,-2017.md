@@ -1,3 +1,10 @@
+# Purpose
+To test the temp outfitters permit application.
+
+# Test Session Details
+* 7 testers scheduled
+* 6 testing sessions performed
+
 # General
 Most users thought there was too much duplicative information gathered.
 
