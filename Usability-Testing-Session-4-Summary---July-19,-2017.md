@@ -5,19 +5,22 @@ To test the temp outfitters permit application.
 * 7 testers scheduled
 * 6 testing sessions performed
 
-# General
-Most users thought there was too much duplicative information gathered.
+# Session Overview
+Each tester was asked to fill out the temp outfitter's form.
 
-All users thought it would be difficult (or unlikely) to complete the form in one sitting. They prefer saving the form and going back to complete it — all users liked the idea of a multi-stage process of application, where they would provide more details as the application moved closer to approval.
+# General Outcomes
+* Most users thought there was too much duplicative information gathered.
+* All users thought it would be difficult (or unlikely) to complete the form in one sitting. They prefer saving the form and going back to complete it. All users liked the idea of a multi-stage process of application, where they would provide more details as the application moved closer to approval.
 
-**Questions/Solutions**
+# Results and Insights
 * Save application for completing over time
 
 
-# Applicant Information
-Most users had minimal issues with this section. Several users thought the small entity questions would be confusing — not that the description or question was presented poorly, but that it might just be a confusing topic in general and users might not want to read the fine print carefully.
+## Applicant Information
+#### Result: Somewhat Successful
+* Most users had minimal issues with this section. Several users thought the small entity questions would be confusing — not that the description or question was presented poorly, but that it might just be a confusing topic in general and users might not want to read the fine print carefully.
 
-**Questions/Solutions**
+#### Recommendations:
 * None
 
 # Description of Activity
