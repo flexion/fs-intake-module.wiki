@@ -30,14 +30,11 @@ Review new layout of admin landing page.
 
 # August 31 and September 1, 2017
 
-Number of Users: TBD
+Number of Users: 3
 
-Type: Outfitter Guides
+Type: Special Use Admins
 
-Review changes based on previous research. 
-Review confirmation landing page.
-Review log in process.
-Review UI for accessing past application and replying to admin requests.
+Review Admin Screens for feedback
 
 
 # September 7 and 8, 2017
@@ -57,7 +54,9 @@ Number of Users: TBD
 Type: Outfitter Guides
 
 Review changes based on previous research. 
-Review changes to past application access.
+Review confirmation landing page.
+Review log in process.
+Review UI for accessing past application and replying to admin requests.
 
 
 # September 21 and 22, 2017
