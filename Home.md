@@ -9,3 +9,5 @@
 [Usability testing session 4 summary - July 19, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-testing-session-4-summary-July-19,-2017)
 
 [Usability testing session 5 summary - August 17, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-Testing-Session-5-Summary-August-17,-2017)
+
+[Usability testing session 6 summary - September 1, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-testing-session-6-summary-August-24,-25-and-September-1,-2017)
