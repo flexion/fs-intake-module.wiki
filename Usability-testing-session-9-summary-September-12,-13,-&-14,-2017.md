@@ -2,8 +2,8 @@
 To test the confirmation page and the more information page.
 
 # Test session details
-*4 testers schedlued
-*3 total testing sessions performed
+* 4 testers schedlued
+* 3 total testing sessions performed
 
 ### Landing page
 All users went straight to Temp Outfitter box to find info related to a temp outfitter permit.
