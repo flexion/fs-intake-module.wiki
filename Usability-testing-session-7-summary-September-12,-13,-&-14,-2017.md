@@ -62,7 +62,7 @@ To test the temp outfitter confirmation page and reviewing an application detail
 #### Recommendations:
 * Check on accuracy of info on confirmation page. US Mail, 48 hours etc.
 
-### Application detail page and accept to SUDS flow with special use admin
+## Application detail page and accept to SUDS flow with special use admin
 #### Results: mostly successful
 * Most users had trouble realizing that the e-permit system was going to enter all the application data into SUDS.
 * Most users felt that the “success” alert message made it clear that the data did get entered into SUDS.
