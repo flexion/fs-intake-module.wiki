@@ -1,10 +1,16 @@
 # Purpose - Temp outfitters
-To test the confirmation page and the more information page.
+To test the temp outfitter confirmation page and the temp outfitter more information page.
 
 # Test session details
 * 4 testers schedlued
 * 3 total testing sessions performed
 
+# Session overview
+* Each tester was asked to finder specific information on the landing page
+* Each tester was asked to find specific information on the temp outfitter more information page.
+* Each tester was asked how they thought the temp outfitter confirmation page looked.
+
+# Results and insights
 ### Landing page
 All users went straight to Temp Outfitter box to find info related to a temp outfitter permit.
 Several users had difficulty finding the learn more link, longer than ideal delay or didn’t find it.
