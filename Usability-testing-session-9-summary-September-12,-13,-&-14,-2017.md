@@ -46,9 +46,9 @@ To test the temp outfitter confirmation page and reviewing an application detail
 #### Recommendations:
 * Review learn more info for user focused language and sections
     * Some examples:
-         * - Rename “A temporary use permit is”. Maybe just “about temporary use permits”.
-         * - Rewrite the intro with less forest service speak language.
-         * - Add a “requirements” section.
+         * Rename “A temporary use permit is”. Maybe just “about temporary use permits”.
+         * Rewrite the intro with less forest service speak language.
+         * Add a “requirements” section.
 * Add an anchor link navigation to learn more pages.
 * Add restricted areas if available.
 
