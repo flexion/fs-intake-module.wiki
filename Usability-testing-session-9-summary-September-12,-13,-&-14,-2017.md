@@ -1,14 +1,22 @@
-# Purpose - Temp outfitters
+# Purpose
+#### Guides/outfitters
 To test the temp outfitter confirmation page and the temp outfitter more information page.
 
+#### Special use admin
+To test the temp outfitter confirmation page and reviewing an application detail page and accepting it into SUDS.
+
 # Test session details
-* 4 testers schedlued
-* 3 total testing sessions performed
+* 4 guide/outfitter testers scheduled
+* 3 total guide/outfitter testing sessions performed
+* 3 special use admin testers scheduled
+* 3 special use admin testing sessions performed
 
 # Session overview
-* Each tester was asked to finder specific information on the landing page
-* Each tester was asked to find specific information on the temp outfitter more information page.
-* Each tester was asked how they thought the temp outfitter confirmation page looked.
+* Each guide/outfitter tester was asked to finder specific information on the landing page
+* Each guide/outfitter tester was asked to find specific information on the temp outfitter more information page.
+* Each guide/outfitter tester was asked how they thought the temp outfitter confirmation page looked.
+* Each special use admin tester was asked how they thought the temp outfitter confirmation page looked.
+* Each special use admin tester was asked how they would go about accepting an application to SUDS.
 
 # Results and insights
 ### Landing page with guides/outfitters
@@ -54,7 +62,7 @@ To test the temp outfitter confirmation page and the temp outfitter more informa
 #### Recommendations:
 * Check on accuracy of info on confirmation page. US Mail, 48 hours etc.
 
-### Application detail page and accept flow with special use admin
+### Application detail page and accept to SUDS flow with special use admin
 #### Results: mostly successful
 * Most users had trouble realizing that the e-permit system was going to enter all the application data into SUDS.
 * Most users felt that the “success” alert message made it clear that the data did get entered into SUDS.
