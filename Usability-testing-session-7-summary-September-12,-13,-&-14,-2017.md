@@ -19,7 +19,7 @@ To test the temp outfitter confirmation page and reviewing an application detail
 * Each special use admin tester was asked how they would go about accepting an application to SUDS.
 
 # Results and insights
-### Landing page with guides/outfitters
+## Landing page with guides/outfitters
 #### Results: somewhat successful
 * All users went straight to Temp Outfitter box to find info related to a temp outfitter permit.
 * Several users had difficulty finding the learn more link, longer than ideal delay or didn’t find it.
@@ -33,7 +33,7 @@ To test the temp outfitter confirmation page and reviewing an application detail
 * Create learn more page for both permit types to make a consistent experience and resources.
 
 
-### Learn More Page with guides/outfitters
+## Learn More Page with guides/outfitters
 #### Results: somewhat successful
 * Some users felt that the info on the learn more page could be written in a more user friendly and less forest service like language.
 * Most users felt that the page was too long and hard to navigate.
@@ -52,7 +52,7 @@ To test the temp outfitter confirmation page and reviewing an application detail
 * Add an anchor link navigation to learn more pages.
 * Add restricted areas if available.
 
-### Confirmation page with guides/outfitters and special use admin
+## Confirmation page with guides/outfitters and special use admin
 #### Results: somewhat successful
 * All users felt the info was informative and would help set expectation for next steps.
 * All users felt that the SUA contact info was helpful.
