@@ -74,15 +74,15 @@ To test login, new features in the e-Permit admin screens, review the content fr
 
 ## Confirmation page changes with guides/outfitters
 #### Results: successful
-*All users thought the new information in the “Next Steps” section of the confirmation screen looked good, would be helpful and was accurate.
+* All users thought the new information in the “Next Steps” section of the confirmation screen looked good, would be helpful and was accurate.
 
 #### Recommendations:
 * None
 
 ## Automated emails with guides/outfitters
 #### Results: successful
-*For the submission confirmation email one guide asked if we could add some info about when they could expect to hear about next steps. 
-*“Seems clear and makes sense to me. I dream of getting this much info when I apply for permits.”
+* For the submission confirmation email one guide asked if we could add some info about when they could expect to hear about next steps. 
+* “Seems clear and makes sense to me. I dream of getting this much info when I apply for permits.”
 
 #### Recommendations:
 * None
