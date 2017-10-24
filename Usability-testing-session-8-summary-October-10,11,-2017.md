@@ -1,9 +1,9 @@
 # Purpose
 #### Guides/outfitters
-To test the temp outfitter log in flow and application management screens.Review automated emails.
+To test the temp outfitter login flow, application management screens and review automated emails.
 
 #### Special use admin
-To test log in and new features in the e-Permit admin screens as well as review the content from a few temp outfitter permit sections. Review automated emails.
+To test login, new features in the e-Permit admin screens, review the content from a few temp outfitter permit sections, and review automated emails.
 
 # Test session details
 * 3 guide/outfitter testers scheduled with 4 guides
