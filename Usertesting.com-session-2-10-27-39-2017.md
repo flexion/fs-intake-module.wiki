@@ -22,7 +22,7 @@ Everything on the page was really clear and easy to find.
 Several users commented that the site is really well done and easy to navigate.
 
 
-####Temp Outfitter Questions
+### Temp Outfitter Questions
 **Is a Temporary Outfitter Permit renewable?**
 * Most users found found the answer quickly on landing page.
 * One user went directly to learn more page without checking bullet list.
