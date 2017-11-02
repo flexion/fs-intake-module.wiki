@@ -22,7 +22,7 @@ Everything on the page was really clear and easy to find.
 Several users commented that the site is really well done and easy to navigate.
 
 
-### Temp Outfitter Questions
+## Temp Outfitter Questions
 **Is a Temporary Outfitter Permit renewable?**
 * Most users found found the answer quickly on landing page.
 * One user went directly to learn more page without checking bullet list.
@@ -48,7 +48,7 @@ Several users commented that the site is really well done and easy to navigate.
 * After reviewing it the first time all users calculated the cost quickly.
 * One user remembered the answer and entered it without returning the the cost table.
 
-####Noncommercial Questions
+## Noncommercial Questions
 When referencing the new permit type all users knew to to return to the landing page and reference noncommercial bullet list and get access to the learn more link.
 
 **How much does a Noncommercial Permit cost?**
