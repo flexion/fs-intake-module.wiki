@@ -18,4 +18,4 @@
 
 [Usability testing session 9 summary - October 27, 2017](https://github.com/flexion/fs-intake-module/wiki/Usertesting.com-session-2-summary-October-27,-2017)
 
-[Usability testing session 10 summary - November 06, 2017]()
+[Usability testing session 10 summary - November 06, 2017](https://github.com/flexion/fs-intake-module/wiki/Usability-testing-session-10-summary---November-06,-2017)
